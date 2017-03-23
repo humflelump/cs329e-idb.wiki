@@ -1,1 +1,1 @@
-Its where the user first goes
+The splash page is what the user sees when the user first enters the app. The first thing to see is a large banner of The Beatles. It is centered and stretched across the entire screen such that copies of it will appear to the left and right if necessary.
