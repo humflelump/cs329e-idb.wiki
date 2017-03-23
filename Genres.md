@@ -1,1 +1,2 @@
-so much genre!
+One way to define music is through its genre, or "a category of artistic, musical, or literary composition characterized by a particular style, form, or content."[1](https://www.merriam-webster.com/dictionary/genre) 
+Ian researched a few major genres of music and explained some defining attributes, how they came about, their bestselling albums, and genres of music that are children of the major genre, i.e. subgenres.
