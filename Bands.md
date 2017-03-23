@@ -1,7 +1,11 @@
 ##Bands Information Page
 
 ###Main Pillar Page
-The bands table includes:
-Name
-Members
-Years active, best selling album
+The table of bands includes the following information:
+* Name
+* Members
+* Years active
+* Best selling album
+* Genres
+
+Each band name is a link which directs you to their own individual page on our website. There you will find a more detailed history of the band along with an image as the page's banner.
