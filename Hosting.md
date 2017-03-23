@@ -1,0 +1,1 @@
+We used Github Pages to host the website. We used Namecheap to provide a domain name.
