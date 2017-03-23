@@ -1,0 +1,1 @@
+In this day and age, we are bombarded with many different types of music. The purpose of this website is to allow the user to filter through all the noise and discover the content they love the most.
