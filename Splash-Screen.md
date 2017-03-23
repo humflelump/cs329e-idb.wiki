@@ -1,1 +1,3 @@
 The splash page is what the user sees when the user first enters the app. The first thing to see is a large banner of The Beatles. It is centered and stretched across the entire screen such that copies of it will appear to the left and right if necessary. The image's source is Google Images.
+
+The boxes with images in them are contained within a flex box which has the justify-content property set to 'space-around'. The images were also obtained from Google Images. A hover property is set on the box which changes the cursor to 'pointer' and the outline to dashed. The 'onclick' property sets the link to the bands page.
