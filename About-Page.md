@@ -1,4 +1,3 @@
-The About Page contains information about each team member, as well as the tools we used for the project.
+The **About Page** contains information about each team member, as well as the tools we used for the project. It also includes facts like how many commits and issues were made. All the team members made a bio and added their picture.
 
-* Member: name, image, bio, responsibilities
-* Team facts: commits, issues, tools used
+All the boxes with content were made using flexboxes with a 'justify-content' of 'space-sround'. The round images were made by setting the 'border-radius' to 50% after doing some transformation on the image to make it square shaped. 
