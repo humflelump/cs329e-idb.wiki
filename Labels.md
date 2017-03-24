@@ -1,4 +1,4 @@
-In the mainstream music industry, artists usually rely on  record labels to expand their fanbase, market their albums, and and be promoted/seen on multiple media platforms. Record labels provide publicists, who assist performers in gaining positive media coverage, and handle the artists' merchandise sales and distribution.
+In the mainstream music industry, artists usually rely on  record labels to expand their fan base, market their albums, and be promoted/seen on multiple media platforms. Record labels provide publicists, who assist performers in gaining positive media coverage, and handle the artists' merchandise sales and distribution.
 
 **Attributes** that pertain to music Labels are listed together (name, year founded, founder(s), website link, and summary of the label.)
 
