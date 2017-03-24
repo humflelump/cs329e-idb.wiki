@@ -3,3 +3,5 @@ When the user first goes to the website, the user will be shown the **Splash Scr
 By navigating to the **About Section**, the user can view the profiles of all the contributors to the project. Additionally, the user can navigate to various portions of the github page.
 
 Upon entering the **Genres Section**, the user is presented with overall information about popular music genres. But the user can use the navigation bar to drill down and find more detailed information about the genres such as twitter posts and youtube videos.
+
+Similarly, the **Bands Section** contains general information about the bands discussed in the website, but you can get more information by navigating to a specific band.
