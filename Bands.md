@@ -1,12 +1,2 @@
-## Bands Information Page
-
-### Main Pillar Page
-The table of bands includes the following information:
-* Name
-* Members
-* Years active
-* Best selling album
-* Genres
-
-### Individual Band Page
-Each band name is a link which directs you to their own individual page on our website. There you will find a more detailed history of the band along with an image as the page's banner.
+     The Bands page was created to explore diversity in style of bands. Some of the most well-known bands in music history are rock bands such as The Beatles, The Rolling Stones, and Nirvana. As music fans, we wanted to display bands that vary in both genre and time period. The Beatles describes the 60s, as rock and pop were beginning to take over the music charts. The Jackson Five illustrates the crossover of disco, rhythm and blues, and funk with the pop audiences. Last, but not least, The Roots represents a more modern type of band, specializing in hip hop. Each band, in their own way,contributes to the current status of the American pop culture and the evolution of music preference and style. 
+     The band page include the names, members, years active, best selling album, and genres of the each band. The bands' names link to each band's individual page. Each page consists the bands image as the page banner and a Twitter feed that enables fans to follow along with the artists. There is also brief summary of each band along with a video that gives visitors a glimpse of the band's art. If visitors would like more information about the bands, they can click on the link to the bands website which is above the album cover of their best selling album.
