@@ -1,1 +1,1 @@
-Our group name is Procrasination Nation. Our team members are Mark Metzger, Ian Phillips, Fernando Ruix, Courtney Austin, and Lauren Kagetsu.
+Our group name is Procrasination Nation. Our team members are Mark Metzger, Ian Phillips, Fernando Ruiz, Courtney Austin, and Lauren Kagetsu.
