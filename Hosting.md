@@ -1,1 +1,1 @@
-We used Github Pages to host the website. We used Namecheap to provide a domain name.
+We are using Digital Ocean to host the website. We used Namecheap to provide a domain name.
