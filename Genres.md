@@ -6,7 +6,7 @@ One way to define music is through its **genre**, or "a category of artistic, mu
 
 **Images:** For the main Genres page, I embedded a banner of a timeline analysis of album releases in each genre from the 1950s onward.[2](https://music-timeline.appspot.com/) I embedded a pictures of famous musicians/bands in the banners for each genre page to match the home splash screen, including Michael Jackson for pop music, Outkast for hip hop music, The Rolling Stones for rock music, Thelonious Monk for jazz music, and Kenny Chesney for country music.
 
-**Videos:** On each genre page there is an embedded youtube video. I had to resize the embedded videos to align with the genre description which took careful attention to the aspect ratio.
+**Videos:** On each genre page there is an embedded youtube video. This allows the user easy access to a good example of that genre's music without having to leave the page. I had to resize the embedded videos to align with the genre description which took careful attention to the aspect ratio.
 
 **Suggestion Box:** If the user appreciated the genre descriptions and accompanying information, perhaps they would want to see their favorite genre covered on thebestbands.me. To accommodate for user suggestions I added an html form at the bottom of the genres page with a simple function in the backend app.py that routes the user to a thank-you page for confirmation of their submitted suggestions. In practice it would send the website maintainer an email of the suggestion in order to allow them to improve the content and the suggester a confirmation email as well. 
 
